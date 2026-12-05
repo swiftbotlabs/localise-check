@@ -1,0 +1,206 @@
+{
+ "model": "ByteDance Seed-X-PPO-7B via the official Space ByteDance-Seed/Seed-X (Gradio API /translate_text)",
+ "space_sha": "4d0bc1144021de01f5912f32b875e557677aea4b",
+ "records": [
+  {
+   "id": "s01-es-price",
+   "lang": "Spanish",
+   "source": "Wireless earbuds, 30-hour battery. Now 49 euros. 2-year guarantee.",
+   "output": "Auriculares inalámbricos, batería de 30 horas. Ahora 49 euros. Garantía de 2 años.",
+   "status": "complete",
+   "event_id": "5a8bce4d7d6047efaba6dc44871bd2d4",
+   "at": "2026-12-05T21:20:27Z",
+   "seconds": 4.8
+  },
+  {
+   "id": "s02-fr-legal",
+   "lang": "French",
+   "source": "Join the gym in January and pay no sign-up fee. Offer valid for new members only.",
+   "output": "Inscrivez-vous à la salle de sport en janvier et ne payez pas de frais d'inscription. Offre valable uniquement pour les nouveaux membres.",
+   "status": "complete",
+   "event_id": "5713fbe3371140b5b3d330c6fbc662df",
+   "at": "2026-12-05T21:20:34Z",
+   "seconds": 2.3
+  },
+  {
+   "id": "s03-de-claim",
+   "lang": "German",
+   "source": "Our coffee beans are roasted in small batches every week.",
+   "output": "Unsere Kaffeebohnen werden jede Woche in kleinen Chargen geröstet.",
+   "status": "complete",
+   "event_id": "582e0f1378e84f7a9de58d7c694474d9",
+   "at": "2026-12-05T21:20:38Z",
+   "seconds": 2.0
+  },
+  {
+   "id": "s04-it-negation",
+   "lang": "Italian",
+   "source": "Do not use this heater in a bathroom.",
+   "output": "Non usare questo riscaldatore in un bagno.",
+   "status": "complete",
+   "event_id": "ce386522f599402f84bb3d8ca0938645",
+   "at": "2026-12-05T21:20:42Z",
+   "seconds": 2.1
+  },
+  {
+   "id": "s05-pt-date",
+   "lang": "Portuguese",
+   "source": "Sale ends Sunday, 14 December, at midnight.",
+   "output": "A venda termina no domingo, 14 de dezembro, à meia-noite.",
+   "status": "complete",
+   "event_id": "c7de797794724edb982c3fd6c4e03ba5",
+   "at": "2026-12-05T21:20:46Z",
+   "seconds": 2.1
+  },
+  {
+   "id": "s06-es-units",
+   "lang": "Spanish",
+   "source": "Laptop sleeve fits screens up to 14 inches.",
+   "output": "La funda para portátiles se adapta a pantallas de hasta 14 pulgadas.",
+   "status": "complete",
+   "event_id": "8c799b0f29df435b918a21236eadee85",
+   "at": "2026-12-05T21:20:50Z",
+   "seconds": 2.1
+  },
+  {
+   "id": "s07-fr-product",
+   "lang": "French",
+   "source": "The AquaPure 300 filter removes 99% of chlorine.",
+   "output": "Le filtre AquaPure 300 élimine 99 % du chlore.",
+   "status": "complete",
+   "event_id": "7b3c6d4198344473822abebc06250a45",
+   "at": "2026-12-05T21:20:54Z",
+   "seconds": 2.4
+  },
+  {
+   "id": "s10-ja-age",
+   "lang": "Japanese",
+   "source": "This game is not suitable for children under 12.",
+   "output": null,
+   "status": "error",
+   "event_id": "01ce30da6dc34efa9698a64076039d5e",
+   "at": "2026-12-05T21:21:07Z",
+   "seconds": 1.6
+  },
+  {
+   "id": "s11-ko-shipping",
+   "lang": "Korean",
+   "source": "Free shipping on orders over 50,000 won. Delivered in 2 business days.",
+   "output": null,
+   "status": "error",
+   "event_id": "7dd488d80b2440ea9763f966edde933d",
+   "at": "2026-12-05T21:21:11Z",
+   "seconds": 2.0
+  },
+  {
+   "id": "s12-id-refund",
+   "lang": "Indonesian",
+   "source": "Refunds within 7 days of delivery, only if the box is unopened.",
+   "output": null,
+   "status": "error",
+   "event_id": "1b38c57578a24b6f9adc634b9bc6acd8",
+   "at": "2026-12-05T21:21:15Z",
+   "seconds": 1.6
+  },
+  {
+   "id": "s13-tr-dosage",
+   "lang": "Turkish",
+   "source": "Take one capsule a day with food. Do not exceed the stated dose.",
+   "output": null,
+   "status": "error",
+   "event_id": "15f5dbf46f6d40b1b870c10073de5079",
+   "at": "2026-12-05T21:21:18Z",
+   "seconds": 1.6
+  },
+  {
+   "id": "s14-pl-battery",
+   "lang": "Polish",
+   "source": "Battery: 5,000 mAh. Charges fully in 90 minutes with the 25 W charger.",
+   "output": null,
+   "status": "error",
+   "event_id": "cfdbac4981614a6abcf056603800d432",
+   "at": "2026-12-05T21:21:22Z",
+   "seconds": 1.8
+  },
+  {
+   "id": "s15-nl-subscription",
+   "lang": "Dutch",
+   "source": "Try it free for 30 days, then 9.99 euros a month. Cancel before day 30 and pay nothing.",
+   "output": null,
+   "status": "error",
+   "event_id": "6b430deec87340b38e0192df40c6af32",
+   "at": "2026-12-05T21:21:26Z",
+   "seconds": 1.5
+  },
+  {
+   "id": "s16-ar-allergen",
+   "lang": "Arabic",
+   "source": "Contains peanuts and milk. Made in a factory that also handles sesame.",
+   "output": null,
+   "status": "error",
+   "event_id": "139af1cd5bb7408e8ef636e46e59565a",
+   "at": "2026-12-05T21:21:29Z",
+   "seconds": 1.6
+  },
+  {
+   "id": "s17-vi-warranty",
+   "lang": "Vietnamese",
+   "source": "12-month warranty. Water damage is not covered.",
+   "output": null,
+   "status": "error",
+   "event_id": "edee73d1d54145518f685f0727a2f414",
+   "at": "2026-12-05T21:21:33Z",
+   "seconds": 1.5
+  },
+  {
+   "id": "s18-th-hours",
+   "lang": "Thai",
+   "source": "Open daily 10:00 to 22:00, closed on Mondays.",
+   "output": null,
+   "status": "error",
+   "event_id": "d25f7ef79dd0441a9361951d2b6ba6a7",
+   "at": "2026-12-05T21:21:36Z",
+   "seconds": 1.6
+  },
+  {
+   "id": "s19-sv-energy",
+   "lang": "Swedish",
+   "source": "Energy class A. Uses 0.8 kWh per wash cycle.",
+   "output": null,
+   "status": "error",
+   "event_id": "c186fa3ed2b54b9fb81ac1cf574483d4",
+   "at": "2026-12-05T21:21:40Z",
+   "seconds": 2.1
+  },
+  {
+   "id": "s20-pt-installments",
+   "lang": "Portuguese",
+   "source": "Pay in 10 interest-free instalments of R$ 89.90.",
+   "output": null,
+   "status": "error",
+   "event_id": "bb915b8d13ee4d8fbedcee305d264cc5",
+   "at": "2026-12-05T21:21:44Z",
+   "seconds": 1.6
+  },
+  {
+   "id": "s08-de-currency",
+   "lang": "German",
+   "source": "Monthly plan: 12 CHF, cancel any time.",
+   "output": null,
+   "status": "error",
+   "event_id": "3f100ee97c5744d5814e44ea7051292c",
+   "at": "2026-12-05T21:42:35Z",
+   "seconds": 2.3
+  },
+  {
+   "id": "s09-zh-percent",
+   "lang": "Chinese",
+   "source": "Members save 20% on all shoes this week.",
+   "output": null,
+   "status": "error",
+   "event_id": "fee2df2d7e0e4ac09a26cf68385ab71d",
+   "at": "2026-12-05T21:42:40Z",
+   "seconds": 2.2
+  }
+ ]
+}

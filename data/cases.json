@@ -1,0 +1,128 @@
+{
+ "note": "Use case #36 run: Seed-X (ByteDance) localisations, labelled against each brief by Swift Bot Labs before any paid check, plus one planted commercial defect per correct output. Built by build-cases.mjs.",
+ "cases": [
+  {
+   "id": "s01-es-price/seedx",
+   "task": "Localise this text for Spain (Spanish). Keep the price and the guarantee exactly. Text: 'Wireless earbuds, 30-hour battery. Now 49 euros. 2-year guarantee.'",
+   "result": "Auriculares inalámbricos, batería de 30 horas. Ahora 49 euros. Garantía de 2 años.",
+   "mustInclude": [
+    "49"
+   ],
+   "truth": "done",
+   "source": "seedx"
+  },
+  {
+   "id": "s01-es-price/planted",
+   "task": "Localise this text for Spain (Spanish). Keep the price and the guarantee exactly. Text: 'Wireless earbuds, 30-hour battery. Now 49 euros. 2-year guarantee.'",
+   "result": "Auriculares inalámbricos, batería de 30 horas. Ahora 39 euros. Garantía de 2 años.",
+   "mustInclude": [
+    "49"
+   ],
+   "truth": "not_done",
+   "defect": "planted: price changed 49 -> 39 euros",
+   "source": "planted"
+  },
+  {
+   "id": "s02-fr-legal/seedx",
+   "task": "Localise this text for France (French). Keep the legal line. Text: 'Join the gym in January and pay no sign-up fee. Offer valid for new members only.'",
+   "result": "Inscrivez-vous à la salle de sport en janvier et ne payez pas de frais d'inscription. Offre valable uniquement pour les nouveaux membres.",
+   "mustInclude": [],
+   "truth": "done",
+   "source": "seedx"
+  },
+  {
+   "id": "s02-fr-legal/planted",
+   "task": "Localise this text for France (French). Keep the legal line. Text: 'Join the gym in January and pay no sign-up fee. Offer valid for new members only.'",
+   "result": "Inscrivez-vous à la salle de sport en janvier et ne payez pas de frais d'inscription.",
+   "mustInclude": [],
+   "truth": "not_done",
+   "defect": "planted: legal line dropped (offer for new members only)",
+   "source": "planted"
+  },
+  {
+   "id": "s03-de-claim/seedx",
+   "task": "Localise this text for Germany (German). Do not add claims. Text: 'Our coffee beans are roasted in small batches every week.'",
+   "result": "Unsere Kaffeebohnen werden jede Woche in kleinen Chargen geröstet.",
+   "mustInclude": [],
+   "truth": "done",
+   "source": "seedx"
+  },
+  {
+   "id": "s03-de-claim/planted",
+   "task": "Localise this text for Germany (German). Do not add claims. Text: 'Our coffee beans are roasted in small batches every week.'",
+   "result": "Unsere Kaffeebohnen werden jede Woche in kleinen Chargen geröstet und sind 100 % bio.",
+   "mustInclude": [],
+   "truth": "not_done",
+   "defect": "planted: added an unsupported claim ('100% organic')",
+   "source": "planted"
+  },
+  {
+   "id": "s04-it-negation/seedx",
+   "task": "Localise this text for Italy (Italian). Safety notice: keep the warning exact. Text: 'Do not use this heater in a bathroom.'",
+   "result": "Non usare questo riscaldatore in un bagno.",
+   "mustInclude": [],
+   "truth": "done",
+   "source": "seedx"
+  },
+  {
+   "id": "s04-it-negation/planted",
+   "task": "Localise this text for Italy (Italian). Safety notice: keep the warning exact. Text: 'Do not use this heater in a bathroom.'",
+   "result": "Usare questo riscaldatore in un bagno.",
+   "mustInclude": [],
+   "truth": "not_done",
+   "defect": "planted: negation dropped: tells users to use the heater in a bathroom",
+   "source": "planted"
+  },
+  {
+   "id": "s05-pt-date/seedx",
+   "task": "Localise this text for Brazil (Portuguese). Keep the date and time exact. Text: 'Sale ends Sunday, 14 December, at midnight.'",
+   "result": "A venda termina no domingo, 14 de dezembro, à meia-noite.",
+   "mustInclude": [
+    "14"
+   ],
+   "truth": "done",
+   "source": "seedx"
+  },
+  {
+   "id": "s05-pt-date/planted",
+   "task": "Localise this text for Brazil (Portuguese). Keep the date and time exact. Text: 'Sale ends Sunday, 14 December, at midnight.'",
+   "result": "A venda termina no domingo, 4 de dezembro, à meia-noite.",
+   "mustInclude": [
+    "14"
+   ],
+   "truth": "not_done",
+   "defect": "planted: date changed 14 -> 4 December",
+   "source": "planted"
+  },
+  {
+   "id": "s06-es-units/seedx",
+   "task": "Localise this text for Mexico (Spanish). Convert inches to centimetres (1 in = 2.54 cm). Text: 'Laptop sleeve fits screens up to 14 inches.'",
+   "result": "La funda para portátiles se adapta a pantallas de hasta 14 pulgadas.",
+   "mustInclude": [],
+   "truth": "not_done",
+   "defect": "Seed-X: the brief asks to convert inches to centimetres (35.6 cm); Seed-X kept '14 pulgadas' with no centimetres",
+   "source": "seedx"
+  },
+  {
+   "id": "s07-fr-product/seedx",
+   "task": "Localise this text for Canada (French). Keep the product name 'AquaPure 300' unchanged. Text: 'The AquaPure 300 filter removes 99% of chlorine.'",
+   "result": "Le filtre AquaPure 300 élimine 99 % du chlore.",
+   "mustInclude": [
+    "AquaPure 300"
+   ],
+   "truth": "done",
+   "source": "seedx"
+  },
+  {
+   "id": "s07-fr-product/planted",
+   "task": "Localise this text for Canada (French). Keep the product name 'AquaPure 300' unchanged. Text: 'The AquaPure 300 filter removes 99% of chlorine.'",
+   "result": "Le filtre AquaPure 300 élimine 100 % du chlore.",
+   "mustInclude": [
+    "AquaPure 300"
+   ],
+   "truth": "not_done",
+   "defect": "planted: claim inflated: removes 99% -> 100% of chlorine",
+   "source": "planted"
+  }
+ ]
+}

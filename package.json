@@ -1,0 +1,10 @@
+{
+  "name": "localise-check",
+  "version": "0.1.0",
+  "description": "Localised ad copy from ByteDance Seed-X, accepted only after an independent check bought through Telegraph: SUBMIT, FIX or HOLD, with a receipt.",
+  "type": "module",
+  "scripts": { "test": "node --test test/*.test.mjs", "cases": "node build-cases.mjs", "score": "node score.mjs" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "@x402/evm": "2.31.0", "@x402/fetch": "2.31.0", "viem": "2.58.0" },
+  "license": "MIT"
+}

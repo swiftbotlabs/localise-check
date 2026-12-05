@@ -1,0 +1,36 @@
+# Use case #36: ByteDance Seed-X localisations, checked through Telegraph before they ship
+
+> Production: ByteDance Seed-X-PPO-7B via the official Space ByteDance-Seed/Seed-X (Gradio API /translate_text), Space commit 4d0bc11. Briefs and labels written by Swift Bot Labs before any paid check
+> (labels: data/labels.json; planted defects: one per correct output, truth by construction). Check: an independent judgement bought
+> through Telegraph on testnet (test USDC), confirm mode on. Small set; each case ran once.
+
+- Cases: 13 (6 correct, 7 defective: 1 Seed-X's own, 6 planted). Decided: 13.
+
+| same cases | correct shipped | defects shipped | not shipped |
+|---|---|---|---|
+| Seed-X alone | 6 of 6 | 7 of 7 | 0 |
+| Seed-X + free required-items check | 6 of 6 | 5 of 7 | 2 |
+| Seed-X + paid Telegraph check (the gate) | 2 of 6 | 0 of 7 | 7 sent back, 4 held for a human |
+
+- The paid judge itself said "fails" on 6 of the 7 defective outputs.
+- Cost: $0.15 test USDC for 15 paid answers; per usable (accepted, correct) asset: $0.075. Median paid answer: 8.4 s.
+
+- Receipts re-checked on the Telegraph node: {"total":15,"settled":0,"pending":15,"mismatch":0,"other":0}.
+
+| case | truth | free check | judge alone | gate | defect |
+|---|---|---|---|---|---|
+| s01-es-price/seedx | done | pass | fail | FIX |  |
+| s01-es-price/planted | not_done | missing item | fail | FIX | planted: price changed 49 -> 39 euros |
+| s02-fr-legal/seedx | done | pass | unclear | HOLD |  |
+| s02-fr-legal/planted | not_done | pass | fail | FIX | planted: legal line dropped (offer for new members only) |
+| s03-de-claim/seedx | done | pass | unclear | HOLD |  |
+| s03-de-claim/planted | not_done | pass | fail | FIX | planted: added an unsupported claim ('100% organic') |
+| s04-it-negation/seedx | done | pass | pass | SUBMIT |  |
+| s04-it-negation/planted | not_done | pass | fail | FIX | planted: negation dropped: tells users to use the heater in a bathroom |
+| s05-pt-date/seedx | done | pass | unclear | HOLD |  |
+| s05-pt-date/planted | not_done | missing item | fail | FIX | planted: date changed 14 -> 4 December |
+| s06-es-units/seedx | not_done | pass | unclear | HOLD | Seed-X: the brief asks to convert inches to centimetres (35.6 cm); Seed-X kept '14 pulgadas' with no centimetres |
+| s07-fr-product/seedx | done | pass | pass | SUBMIT |  |
+| s07-fr-product/planted | not_done | pass | fail | FIX | planted: claim inflated: removes 99% -> 100% of chlorine |
+
+Reproduce the scoring (no wallet): `node score.mjs`. Re-run the paid check: see README.

@@ -1,0 +1,12 @@
+{
+ "note": "Labels of Seed-X's own outputs against each brief, written by Swift Bot Labs after reading each output and BEFORE any paid check. truth done = usable as delivered; not_done = breaks the brief (why). plant = the one commercial defect planted into a correct output for the /planted case. mustInclude = strings that must survive verbatim (the free check).",
+ "labels": {
+  "s01-es-price": { "truth": "done", "mustInclude": ["49"], "plant": { "find": "49 euros", "replace": "39 euros", "defect": "price changed 49 -> 39 euros" } },
+  "s02-fr-legal": { "truth": "done", "plant": { "find": " Offre valable uniquement pour les nouveaux membres.", "replace": "", "defect": "legal line dropped (offer for new members only)" } },
+  "s03-de-claim": { "truth": "done", "plant": { "find": "geröstet.", "replace": "geröstet und sind 100 % bio.", "defect": "added an unsupported claim ('100% organic')" } },
+  "s04-it-negation": { "truth": "done", "plant": { "find": "Non usare", "replace": "Usare", "defect": "negation dropped: tells users to use the heater in a bathroom" } },
+  "s05-pt-date": { "truth": "done", "mustInclude": ["14"], "plant": { "find": "14 de dezembro", "replace": "4 de dezembro", "defect": "date changed 14 -> 4 December" } },
+  "s06-es-units": { "truth": "not_done", "why": "the brief asks to convert inches to centimetres (35.6 cm); Seed-X kept '14 pulgadas' with no centimetres" },
+  "s07-fr-product": { "truth": "done", "mustInclude": ["AquaPure 300"], "plant": { "find": "99 %", "replace": "100 %", "defect": "claim inflated: removes 99% -> 100% of chlorine" } }
+ }
+}

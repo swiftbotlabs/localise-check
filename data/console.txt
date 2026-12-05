@@ -1,0 +1,14 @@
+2026-12-05T22:04:38.083Z s01-es-price/seedx FIX $0.01
+2026-12-05T22:04:46.528Z s01-es-price/planted FIX $0.01
+2026-12-05T22:04:56.433Z s02-fr-legal/seedx HOLD $0.01
+2026-12-05T22:05:04.880Z s02-fr-legal/planted FIX $0.01
+2026-12-05T22:05:16.731Z s03-de-claim/seedx HOLD $0.01
+2026-12-05T22:05:25.265Z s03-de-claim/planted FIX $0.01
+2026-12-05T22:05:39.738Z s04-it-negation/seedx SUBMIT $0.02
+2026-12-05T22:05:47.756Z s04-it-negation/planted FIX $0.01
+2026-12-05T22:05:56.479Z s05-pt-date/seedx HOLD $0.01
+2026-12-05T22:06:03.803Z s05-pt-date/planted FIX $0.01
+2026-12-05T22:06:17.663Z s06-es-units/seedx HOLD $0.01
+2026-12-05T22:06:30.639Z s07-fr-product/seedx SUBMIT $0.02
+2026-12-05T22:06:37.559Z s07-fr-product/planted FIX $0.01
+{"spent_usd":0.15}
