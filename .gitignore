@@ -1,3 +1,4 @@
 node_modules
 .env
 data/ledger.jsonl
+data/ledger.run2.jsonl

@@ -1,0 +1,30 @@
+{
+ "cases": 13,
+ "decided": 13,
+ "good": 6,
+ "bad": 7,
+ "seedx_bad": 1,
+ "planted": 6,
+ "bad_stopped_by_judge": 1,
+ "paid_answers": 29,
+ "cost_usd": 0.29,
+ "median_answer_s": 7.3,
+ "cost_per_usable_usd": 0.0483,
+ "retried": [],
+ "side_by_side": {
+  "alone": {
+   "shipped_good": 6,
+   "shipped_bad": 7
+  },
+  "free": {
+   "shipped_good": 6,
+   "shipped_bad": 5
+  },
+  "gate": {
+   "shipped_good": 6,
+   "shipped_bad": 0,
+   "held": 1,
+   "sent_back": 6
+  }
+ }
+}

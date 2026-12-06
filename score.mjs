@@ -4,6 +4,8 @@
 // Side by side for the same cases: Seed-X alone (ships everything), Seed-X + the free required-items check, Seed-X + the paid check.
 import fs from "node:fs";
 const here = (f) => new URL(f, import.meta.url);
+// LC_RUN=2 scores a second run: reads/writes data/receipts-verify.run2.json, RESULTS.run2.md, data/results.run2.json.
+const RUN = process.env.LC_RUN ? `.run${process.env.LC_RUN}` : "";
 const ledgers = (process.env.GG_LEDGER || (fs.existsSync(here("./data/ledger.jsonl")) ? here("./data/ledger.jsonl") : here("./data/ledger.public.jsonl")).pathname).split(",").filter(Boolean);
 const { cases } = JSON.parse(fs.readFileSync(here("./data/cases.json"), "utf8"));
 const out = JSON.parse(fs.readFileSync(here("./data/seedx-outputs.json"), "utf8"));
@@ -42,10 +44,11 @@ const lat = buys.map((x) => Number(x.latency_ms || x.ms || 0)).filter(Boolean).s
 t.median_answer_s = lat.length ? +(lat[Math.floor(lat.length / 2)] / 1000).toFixed(1) : null;
 t.cost_per_usable_usd = row.gate.shipped_good ? +(t.cost_usd / row.gate.shipped_good).toFixed(4) : null;
 t.retried = retried; t.side_by_side = row;
-let rv = null; try { rv = JSON.parse(fs.readFileSync(here("./data/receipts-verify.json"), "utf8")); delete rv.receipts; } catch {}
+let rv = null; try { rv = JSON.parse(fs.readFileSync(here(`./data/receipts-verify${RUN}.json`), "utf8")); delete rv.receipts; } catch {}
 const s = (n) => `${n}`;
 const md = [
-  "# Use case #36: ByteDance Seed-X localisations, checked through Telegraph before they ship", "",
+  `# Use case #36: ByteDance Seed-X localisations, checked through Telegraph before they ship${RUN ? ` (run ${process.env.LC_RUN})` : ""}`, "",
+  process.env.LC_NOTE ? `> ${process.env.LC_NOTE}` : null, process.env.LC_NOTE ? "" : null,
   `> Production: ${out.model}, Space commit ${String(out.space_sha).slice(0, 7)}. Briefs and labels written by Swift Bot Labs before any paid check`,
   "> (labels: data/labels.json; planted defects: one per correct output, truth by construction). Check: an independent judgement bought",
   "> through Telegraph on testnet (test USDC), confirm mode on. Small set; each case ran once.", "",
@@ -62,7 +65,7 @@ const md = [
   "Reproduce the scoring (no wallet): `node score.mjs`. Re-run the paid check: see README.", "",
 ];
 if (!process.env.LC_NO_WRITE) {
-  fs.writeFileSync(here("./RESULTS.md"), md.filter((l) => l !== null).join("\n"));
-  fs.writeFileSync(here("./data/results.json"), JSON.stringify(t, null, 1));
+  fs.writeFileSync(here(`./RESULTS${RUN}.md`), md.filter((l) => l !== null).join("\n"));
+  fs.writeFileSync(here(`./data/results${RUN}.json`), JSON.stringify(t, null, 1));
 }
 console.log(JSON.stringify(t));

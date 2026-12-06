@@ -15,7 +15,7 @@
 - The paid judge itself said "fails" on 6 of the 7 defective outputs.
 - Cost: $0.15 test USDC for 15 paid answers; per usable (accepted, correct) asset: $0.075. Median paid answer: 8.4 s.
 
-- Receipts re-checked on the Telegraph node: {"total":15,"settled":0,"pending":15,"mismatch":0,"other":0}.
+- Receipts re-checked on the Telegraph node: {"total":15,"settled":15,"pending":0,"mismatch":0,"other":0}.
 
 | case | truth | free check | judge alone | gate | defect |
 |---|---|---|---|---|---|
